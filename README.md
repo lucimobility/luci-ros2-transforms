@@ -7,10 +7,8 @@ This is the package responsible for all sensor to base_link transformation topic
 ### Dependencies ###
 There are numerous dependencies needed to run and build this package including ROS2 and fakeroot. Rather then have to manually install all of these on your system a development docker image was made and is hosted on the GitHub Container Registry. To download it run `docker run -d -it -p 8765:8765 ghcr.io/lucimobility/luci-sdk-development-image:latest`. This will download the latest image made by the [luci-sdk repo](https://github.com/lucimobility/luci-ros2-sdk). This image should have all of the needed dependencies excluding any custom ROS packages made such as `luci_messages`, you will still need to get those yourself. 
 
-In order to use the image please follow the instructions in the [SDK repo](https://github.com/lucimobility/luci-ros2-sdk/blob/main/docs/1_Getting-Started/2_docker.md) for connecting to a docker image 
+In order to use the image please follow the instructions in the [SDK repo](https://github.com/lucimobility/luci-ros2-sdk/blob/main/docs/2_Installation/1_Quick-Start/1_quick-start.md) for connecting to a docker image 
 
-
-You will also need to add an ssh key to get access to the luci_messages repo. Instructions for that can be found in the development folder of the [SDK repo](https://github.com/lucimobility/luci-ros2-sdk).
 
 Once you are setup with the development image you can start building the package.
 
