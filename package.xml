@@ -1,4 +1,4 @@
-<!-- Copyright 2025 LUCI Mobility, Inc.
+<!-- Copyright 2026 LUCI Mobility, Inc.
 
      Licensed under the Apache License, Version 2.0 (the "License");
      you may not use this file except in compliance with the License.
@@ -16,9 +16,9 @@
 <package format="3">
   <name>luci_transforms</name>
   <version>2.0.0</version>
-  <description>The luci_sensors_tf package is responsible for broadcasting the chair specific Luci sensors positions</description>
+  <description>The luci_transforms package is responsible for broadcasting the chair specific Luci sensors positions</description>
 
-  <maintainer email="josh@luci.com">Josh</maintainer>
+  <maintainer email="rupak@luci.com">Rupak</maintainer>
 
   <license>Apache License 2.0</license>
 

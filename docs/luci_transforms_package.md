@@ -14,8 +14,7 @@ _**Note: All the sensors from LUCI streams are conveniently  already set relativ
 
 | Package | Node |
 |---------|------|
-| luci_transforms | permobil_m3_tf_node |
-| luci_transforms | quickie_500m_tf_node |
+| luci_transforms | luci_dev_kit_tf_node |
 
 | Topics | Subscription / Publish | Message Type | Description |
 |--------|------------------------|--------------|-------------|
